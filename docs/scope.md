@@ -1,8 +1,9 @@
 # pezuj
 
-pezuj is a Python utility that inspects TLS certificates for issuer guard issues and returns a precise exit code. This is part of the Dovrenhake project.
+pezuj is a Python utility that inspects TLS certificates for issuer guard issues and returns a precise exit code.
 
 pezuj - issuer guard for TLS certificates, in Python
+
 
 ## Documentation
 
